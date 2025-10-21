@@ -1,0 +1,44 @@
+import java.util.Scanner;
+
+public class SistemaEscolar {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        
+        // Recebendo as notas dos 8 bimestres
+        System.out.print("Digite a nota do 1º Bimestre: ");
+        double nota1 = scanner.nextDouble();
+        
+        System.out.print("Digite a nota do 2º Bimestre: ");
+        double nota2 = scanner.nextDouble();
+        
+        System.out.print("Digite a nota do 3º Bimestre: ");
+        double nota3 = scanner.nextDouble();
+        
+        System.out.print("Digite a nota do 4º Bimestre: ");
+        double nota4 = scanner.nextDouble();
+
+        // Cálculo das médias bimestrais
+        double media1 = (nota1 + nota2) / 2;
+        double media2 = (nota3 + nota4) / 2;
+        
+        // Cálculo das médias semestrais
+        double mediaSemestral1 = media1;
+        double mediaSemestral2 = media2;
+
+        // Cálculo da média final
+        double mediaFinal = (mediaSemestral1 + mediaSemestral2) / 2;
+
+        // Exibindo os resultados
+        System.out.println("\n1º Bimestre: " + nota1);
+        System.out.println("2º Bimestre: " + nota2);
+        System.out.println("1º Semestre: " + mediaSemestral1);
+        System.out.println("----------------------");
+        System.out.println("3º Bimestre: " + nota3);
+        System.out.println("4º Bimestre: " + nota4);
+        System.out.println("2º Semestre: " + mediaSemestral2);
+        System.out.println("----------------------");
+        System.out.println("Média Final: " + mediaFinal);
+        
+        scanner.close();
+    }
+}
